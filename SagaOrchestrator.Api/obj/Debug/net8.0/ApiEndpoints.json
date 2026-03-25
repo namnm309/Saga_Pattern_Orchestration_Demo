@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "SagaOrchestrator.Api.Controllers.SagaController",
+    "Method": "Execute",
+    "RelativePath": "api/saga/execute",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SagaOrchestrator.Api.Contracts.ExecuteSagaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

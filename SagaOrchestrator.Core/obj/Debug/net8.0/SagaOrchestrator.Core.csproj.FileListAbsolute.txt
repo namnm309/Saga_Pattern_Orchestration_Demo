@@ -1,0 +1,12 @@
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\bin\Debug\net8.0\SagaOrchestrator.Core.deps.json
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\bin\Debug\net8.0\SagaOrchestrator.Core.dll
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\bin\Debug\net8.0\SagaOrchestrator.Core.pdb
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.AssemblyInfoInputs.cache
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.AssemblyInfo.cs
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.csproj.CoreCompileInputs.cache
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.sourcelink.json
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.dll
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\refint\SagaOrchestrator.Core.dll
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\SagaOrchestrator.Core.pdb
+E:\Github\PRN232\Saga Pattern\2\Saga\SagaOrchestrator.Core\obj\Debug\net8.0\ref\SagaOrchestrator.Core.dll

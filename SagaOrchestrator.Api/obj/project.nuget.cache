@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0sIRh+3yUk4=",
+  "success": true,
+  "projectFilePath": "E:\\Github\\PRN232\\Saga Pattern\\2\\Saga\\SagaOrchestrator.Api\\SagaOrchestrator.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MinhNam\\.nuget\\packages\\microsoft.aspnetcore.openapi\\8.0.22\\microsoft.aspnetcore.openapi.8.0.22.nupkg.sha512",
+    "C:\\Users\\MinhNam\\.nuget\\packages\\microsoft.openapi\\1.4.3\\microsoft.openapi.1.4.3.nupkg.sha512"
+  ],
+  "logs": []
+}
